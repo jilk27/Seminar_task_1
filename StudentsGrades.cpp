@@ -76,5 +76,8 @@ int main()
     cout << "Porog start with:";
     cin >> por;
     cout << porog(grades, N, por) << endl;
+
+    delete[] grades;
 }
+
 
